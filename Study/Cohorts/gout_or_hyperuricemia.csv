@@ -43,7 +43,6 @@ gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4035437,FALSE,Gout second
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4035438,FALSE,Gout caused by lead,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4035751,FALSE,Gout secondary to drug,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4035752,FALSE,Gout secondary to enzyme defect,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
-gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4046096,FALSE,Aicardi Goutieres syndrome,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4079745,FALSE,Gouty bursitis,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4083344,FALSE,Gouty tophus of prepatellar bursa,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,4083688,FALSE,Monosodium urate arthritis and periarthritis,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
@@ -92,11 +91,6 @@ gout_or_hyperuricemia,Gout or hyperuricaemia,condition,36715572,FALSE,Chronic pr
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37108592,FALSE,Gouty arthritis of right foot,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37108593,FALSE,Gouty arthritis of right great toe,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37108594,FALSE,Gouty arthritis of left great toe,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
-gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37162233,FALSE,Aicardi Goutieres syndrome type 1,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
-gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37162234,FALSE,Aicardi Goutieres syndrome type 2,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
-gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37162235,FALSE,Aicardi Goutieres syndrome type 3,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
-gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37162236,FALSE,Aicardi Goutieres syndrome type 4,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
-gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37162237,FALSE,Aicardi Goutieres syndrome type 5,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37209406,FALSE,Gouty tophus of left ear,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37209407,FALSE,Gouty tophus of bilateral ears,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout
 gout_or_hyperuricemia,Gout or hyperuricaemia,condition,37209408,FALSE,Gouty tophus of right ear,SNOMED,gout,reviewed_seed,Imported from master codelists,Condition,standard,gout

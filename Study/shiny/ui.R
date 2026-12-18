@@ -15,7 +15,8 @@ analysisChoices <- choices$sequence_ratios_analysis_id
 evidenceClassChoices <- c(
   "Positive controls" = "positive",
   "Negative controls" = "negative",
-  "New potential signals" = "unknown"
+  "New potential signals" = "unknown",
+  "Uncertain reference pairs" = "uncertain"
 )
 sequenceCdmChoices <- sort(unique(data[["sequence_ratios"]]$cdm_name))
 sequenceCdmChoices <- sequenceCdmChoices[!is.na(sequenceCdmChoices)]
@@ -289,7 +290,7 @@ ui <- bslib::page_navbar(
               showcase = shiny::icon("bullseye"), theme = "primary"
             ),
             bslib::value_box(
-              title = "Specificity",
+              title = "Strict below-1 rate",
               value = shiny::textOutput("performance_primary_specificity", inline = TRUE),
               showcase = shiny::icon("shield-halved"), theme = "success"
             ),
@@ -306,7 +307,7 @@ ui <- bslib::page_navbar(
           ),
           shiny::tags$p(
             class = "filter-note",
-            "Primary-design summaries use benchmark controls selected in the sidebar. PPV and NPV use conclusive above-1 and below-1 calls; inconclusive intervals are reported separately."
+            "Primary-design summaries use benchmark controls selected in the sidebar. The strict below-1 rate retains the protocol rule for negative controls; it is not conventional binary specificity. PPV and NPV use conclusive above-1 and below-1 calls; intervals including 1 are reported separately."
           ),
           bslib::card(
             full_screen = TRUE,

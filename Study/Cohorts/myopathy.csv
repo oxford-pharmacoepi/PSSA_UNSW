@@ -11,28 +11,11 @@ myopathy,Myopathy,condition,79804,FALSE,Steinert myotonic dystrophy syndrome,SNO
 myopathy,Myopathy,condition,80399,FALSE,Hereditary progressive muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,81400,FALSE,Neonatal myasthenia gravis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,81539,FALSE,Mitochondrial cytopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,193830,FALSE,Third degree perineal laceration,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,194403,FALSE,Obstructed diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,195673,FALSE,Injury of diaphragm with open wound into cavity,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,196159,FALSE,Old laceration of muscles of pelvic floor,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,196217,FALSE,Congenital anomaly of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,200143,FALSE,Diaphragmatic hernia with gangrene,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,201061,FALSE,Diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,201157,FALSE,Injury of diaphragm without open wound into cavity,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,312383,FALSE,Postpartum cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,312723,FALSE,Congenital heart disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,315560,FALSE,Primary endomyocardial fibrosis cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,316428,FALSE,Hypertrophic obstructive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,318773,FALSE,Dilated cardiomyopathy secondary to alcohol,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,320746,FALSE,Cardiomyopathy associated with another disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,321319,FALSE,Cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,321320,FALSE,Myocardial degeneration,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,432250,FALSE,Infectious disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,436546,FALSE,Strain of subscapularis muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,442180,FALSE,Congenital anomaly of muscle AND/OR tendon,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,443201,FALSE,Disuse muscle atrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,444464,FALSE,Fetal or neonatal effect of chronic maternal circulatory disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,759822,FALSE,Family history of inclusion body myositis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,760737,FALSE,Strain of muscle of right forearm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,760738,FALSE,Strain of muscle of left forearm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,760739,FALSE,Strain of muscle of right upper arm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -67,20 +50,13 @@ myopathy,Myopathy,condition,762185,FALSE,Repetitive strain injury of left thigh,
 myopathy,Myopathy,condition,762186,FALSE,Repetitive strain injury of right ankle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,762187,FALSE,Repetitive strain injury of right foot,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,762188,FALSE,Repetitive strain injury of right thigh,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,762208,FALSE,Family history of polymyositis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,763882,FALSE,Strain of pectoral muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,763883,FALSE,Strain of shoulder muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,763884,FALSE,Strain of muscle of upper arm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,764555,FALSE,Family history of fibromyalgia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
-myopathy,Myopathy,condition,764966,FALSE,Family history of left ventricular noncompaction cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,765066,FALSE,Congenital contracture of left gastrocnemius muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,765110,FALSE,Diaphragmatic hernia with gastroesophageal reflux disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,765130,FALSE,Family history of myasthenia gravis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,765366,FALSE,Strain of left pectoral muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,765369,FALSE,Strain of flexor muscle of right hip,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,765370,FALSE,Strain of left quadriceps muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,765455,FALSE,Family history of disorder of skeletal and/or smooth muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
-myopathy,Myopathy,condition,765771,FALSE,Family history of congenital diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,2111288,FALSE,"MTTL1, commonly called tRNAleu (mitochondrial encephalomyopathy, MELAS) (Deprecated)",CPT4,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,3168877,FALSE,NA,NA,Myopathy_difference,reviewed_seed,Imported from master codelists,NA,NA,Myopathy_difference
 myopathy,Myopathy,condition,3174970,FALSE,NA,NA,Myopathy_difference,reviewed_seed,Imported from master codelists,NA,NA,Myopathy_difference
@@ -90,15 +66,8 @@ myopathy,Myopathy,condition,3186078,FALSE,NA,NA,Myopathy_difference,reviewed_see
 myopathy,Myopathy,condition,3197162,FALSE,NA,NA,Myopathy_difference,reviewed_seed,Imported from master codelists,NA,NA,Myopathy_difference
 myopathy,Myopathy,condition,3654681,FALSE,Chronic alcoholic myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,3654690,FALSE,Acute alcoholic myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3655302,FALSE,Cardiomyopathy due to connective tissue disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3655303,FALSE,Cardiomyopathy due to storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,3655834,FALSE,Myopathy due to chronic alcoholism,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3656112,FALSE,Hypertrophic cardiomyopathy due to glycogen storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3656113,FALSE,Dilated cardiomyopathy due to mitochondrial disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3656119,FALSE,Infiltrative cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3656122,FALSE,Hypertrophic cardiomyopathy due to lysosomal disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,3656146,FALSE,Strain of rectus abdominus muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,3656667,FALSE,Cardiomyopathy due to COVID-19,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,3663194,FALSE,Autoinflammatory syndrome with pyogenic bacterial infection and amylopectinosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4001124,FALSE,Infective myositis of upper arm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4001125,FALSE,Infective myositis of pelvis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -113,18 +82,13 @@ myopathy,Myopathy,condition,4003141,FALSE,Infective myositis of neck,SNOMED,Myop
 myopathy,Myopathy,condition,4003921,FALSE,Ischemic muscular atrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4005765,FALSE,Congenital pyloric spasm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4006277,FALSE,Neonatal hypotonia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4006292,FALSE,Dilated cardiomyopathy due to metabolic disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4006462,FALSE,Merosin deficient congenital muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4006792,FALSE,Dilated cardiomyopathy due to phytanic acid storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4008570,FALSE,Fukuyama congenital muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4008571,FALSE,"Muscle-eye-brain disease, congenital muscular dystrophy",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4008572,FALSE,"Distal muscular dystrophy, Miyoshi type",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4009185,FALSE,Emery-Dreifuss muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4009657,FALSE,Muscular dystrophy-deafmutism syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4009773,FALSE,Walker-Warburg congenital muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4016546,FALSE,Open injury of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4019718,FALSE,Closed injury of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4023964,FALSE,Dilated cardiomyopathy secondary to toxic reaction,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4030434,FALSE,Scapuloperoneal muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4030587,FALSE,Menopausal muscular dystrophy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4031800,FALSE,Mitochondrial trifunctional protein deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -132,7 +96,6 @@ myopathy,Myopathy,condition,4033033,FALSE,Congenital diffuse lipomatosis,SNOMED,
 myopathy,Myopathy,condition,4034961,FALSE,"Muscular atrophy, ataxia, retinitis pigmentosa, and diabetes mellitus",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4035144,FALSE,Primary familial amyloid myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4035792,FALSE,Myotubular myopathy with type I atrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4037495,FALSE,Dilated peripartum cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4045730,FALSE,Transient neonatal myasthenia gravis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4045843,FALSE,Congenital spastic foot,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4045989,FALSE,Congenital articular rigidity with myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
@@ -143,7 +106,6 @@ myopathy,Myopathy,condition,4046356,FALSE,Congenital myasthenic syndrome,SNOMED,
 myopathy,Myopathy,condition,4047866,FALSE,Torticollis due to birth injury,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4047867,FALSE,Sternomastoid injury due to birth injury,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4048093,FALSE,Hamstring injury,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4048268,FALSE,Restrictive cardiomyopathy secondary to infiltrations,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4048495,FALSE,Congenital laryngeal abductor palsy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4048496,FALSE,Congenital laryngeal adductor palsy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4048654,FALSE,Familial infantile myasthenia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -157,7 +119,6 @@ myopathy,Myopathy,condition,4054497,FALSE,Neoplasm of muscle of perineum,SNOMED,
 myopathy,Myopathy,condition,4054528,FALSE,Neoplasm of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4054832,FALSE,Neoplasm of muscle of neck,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4054834,FALSE,Neoplasm of muscle of abdomen,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4055004,FALSE,Irreducible diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4055008,FALSE,Irreducible ischiorectal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4056713,FALSE,"Injury of muscle and tendon of abdomen, lower back and pelvis",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4056714,FALSE,Injury of flexor muscle and tendon of thumb at forearm level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -175,17 +136,12 @@ myopathy,Myopathy,condition,4059257,FALSE,Injury of muscle and tendon at lower l
 myopathy,Myopathy,condition,4059258,FALSE,Injury of muscle(s) and tendon(s) of peroneal muscle group at lower leg level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4059259,FALSE,Injury of multiple muscles and tendons at lower leg level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4059379,FALSE,Mitochondrial myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4060405,FALSE,Dilated cardiomyopathy due to rheumatoid arthritis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4062387,FALSE,Injury of muscle and tendon at thorax level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4062388,FALSE,Injury of muscle and tendon at forearm level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4062390,FALSE,Injury of muscle(s) and tendon(s) of anterior muscle group at lower leg level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4062391,FALSE,Injury of muscle and tendon of long flexor muscle of toe at ankle and foot level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4065029,FALSE,Congenital eventration of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4066010,FALSE,Congenital diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4068262,FALSE,Dilated cardiomyopathy secondary to metazoal myocarditis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4069289,FALSE,"Congenital myotonia, autosomal recessive form",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4071896,FALSE,Secondary dilated cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4076799,FALSE,Restrictive cardiomyopathy secondary to malignancy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4078688,FALSE,Alcohol myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4084268,FALSE,Idiopathic dermatomyositis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4084286,FALSE,Infection of muscle graft,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -195,43 +151,26 @@ myopathy,Myopathy,condition,4092069,FALSE,Malignant neoplasm of sphincter of Odd
 myopathy,Myopathy,condition,4092529,FALSE,Malignant neoplasm of extraocular muscle of orbit,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4093507,FALSE,Herniation of lumbar muscles,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4094104,FALSE,Neoplasm of uncertain behavior of sphincter of Oddi,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4095553,FALSE,Injury of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4097114,FALSE,Benign neoplasm of sphincter of Oddi,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4097992,FALSE,Danish type familial amyloid cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4099147,FALSE,Congenital absence of pectoral muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4099496,FALSE,Neoplasm of uncertain behavior of anal canal and sphincter,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4101863,FALSE,Dilated cardiomyopathy due to myotonic dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4101902,FALSE,Distal muscular dystrophy with juvenile onset,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4102499,FALSE,Benign congenital myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4102501,FALSE,Pelvic muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4103513,FALSE,Dilated cardiomyopathy due to muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4105642,FALSE,Persistent neonatal myasthenia gravis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4108236,FALSE,Hypertrophic cardiomyopathy without obstruction,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4108237,FALSE,Cardiomyopathy due to mucopolysaccharidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4108238,FALSE,Cardiomyopathy in myotonic dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4108239,FALSE,Dystrophic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4108822,FALSE,Primary dilated cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4108898,FALSE,Congenital absent hemidiaphragm - bilateral,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4109087,FALSE,Strain of muscle of upper limb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4109088,FALSE,Strain of muscle of trunk,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4111349,FALSE,Strain of calf muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4111421,FALSE,Cardiac glycogenosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4111569,FALSE,Cardiomyopathy in Friedreich's ataxia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4112302,FALSE,Strain of muscle of lower limb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4113583,FALSE,Congenital sternomastoid tumor,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4115036,FALSE,Strain of abdominal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4115238,FALSE,Low back strain,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4117680,FALSE,Complicated diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4119592,FALSE,Restrictive cardiomyopathy without endomyocardial fibrosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4119959,FALSE,Familial restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4121474,FALSE,Post-myocarditic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4121515,FALSE,Familial hyperkalemic periodic paralysis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4124541,FALSE,Traumatic rupture of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4124692,FALSE,Congestive obstructive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4124693,FALSE,Hypertrophic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4129241,FALSE,Neoplasm of muscle of hip,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4129242,FALSE,Neoplasm of muscle of inguinal region,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4129399,FALSE,Dilated cardiomyopathy caused by radiation,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4129870,FALSE,Neoplasm of muscle of head,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4131429,FALSE,Neoplasm of muscle of face,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4131430,FALSE,Neoplasm of muscle of shoulder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -244,102 +183,61 @@ myopathy,Myopathy,condition,4134163,FALSE,Traumatic division of muscle,SNOMED,My
 myopathy,Myopathy,condition,4134946,FALSE,Crushing injury of muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4134950,FALSE,Strain of tendon of adductor longus,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4137355,FALSE,Strain of back muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4139754,FALSE,Restrictive cardiomyopathy secondary to endocardial fibroelastosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4141588,FALSE,Primary eosinophilic endomyocardial restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4141805,FALSE,Congenital contracture of gastrocnemius muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4142028,FALSE,Ischiorectal hernia with gangrene,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4142185,FALSE,Dilated cardiomyopathy secondary to deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4144463,FALSE,Tachycardia-induced cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4145696,FALSE,Ischemic congestive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4147604,FALSE,Dilated cardiomyopathy due to systemic sclerosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4147982,FALSE,Dilated cardiomyopathy due to viral myocarditis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4148481,FALSE,Irreducible hiatal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4149725,FALSE,Restrictive cardiomyopathy secondary to familial storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4150951,FALSE,O/E - muscle atrophy present,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4151870,FALSE,Congenital torticollis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4154093,FALSE,Cardiomyopathy in Duchenne muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4159156,FALSE,Hiatal hernia with gastroesophageal reflux,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4159652,FALSE,Traumatic hypotonia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4161246,FALSE,Congenital absence of quadriceps muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4162674,FALSE,Restrictive cardiomyopathy with endomyocardial fibrosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4163266,FALSE,Facioscapulohumeral muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4163710,FALSE,Dilated cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4164440,FALSE,Congenital cardiospasm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4167868,FALSE,Danon disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4168796,FALSE,Muscle strain,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4169418,FALSE,Congenital hernia of foramen of Morgagni,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4172641,FALSE,Primary endomyocardial fibrosis restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4172671,FALSE,Severe childhood autosomal recessive muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4173155,FALSE,Congenital absence of abdominal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4175651,FALSE,Contracture of gastrocnemius muscle due to traumatic injury,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4176953,FALSE,Neonatal neuromuscular disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4177187,FALSE,Dilated cardiomyopathy due to Friedreich's ataxia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4177188,FALSE,Cobalt cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4177239,FALSE,Malignant tumor of muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4178460,FALSE,Traumatic rupture of skeletal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4178584,FALSE,Primary familial dilated cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4179650,FALSE,Congenital velopharyngeal incompetence,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4180126,FALSE,Traumatic injury of skeletal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4180607,FALSE,Strain of flexor muscle of hip,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4181170,FALSE,Congenital nonprogressive myopathy with Moebius and Robin sequences,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4182388,FALSE,Lethal neonatal spasticity,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4185379,FALSE,Dilated cardiomyopathy due to bacterial myocarditis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4185450,FALSE,Dilated cardiomyopathy with connective tissue disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4189147,FALSE,Dilated cardiomyopathy due to taurine deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4190653,FALSE,Posterior perineal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4190773,FALSE,Restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4191606,FALSE,Restrictive cardiomyopathy secondary to sarcoidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4194894,FALSE,Muscle and tendon injury,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4195075,FALSE,Congenital myopathy with abnormal subcellular organelles,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4195417,FALSE,Dilated cardiomyopathy due to neuromuscular disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4195688,FALSE,Ocular muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4197087,FALSE,Restrictive cardiomyopathy secondary to amyloidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4203149,FALSE,Primary idiopathic dilated cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4204523,FALSE,Congenital muscular hypertrophy-cerebral syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4204824,FALSE,Multi-core congenital myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4204856,FALSE,Primary eosinophilic endomyocardial cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4205399,FALSE,Lumbosacral strain,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4205593,FALSE,Hypertrophic cardiomyopathy secondary to Friedreich's ataxia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4205714,FALSE,Hereditary myopathy associated with hydrocephalus,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4207805,FALSE,Idiopathic myoglobinuria,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4211345,FALSE,Anterior perineal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4211517,FALSE,Restrictive cardiomyopathy secondary to hemochromatosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4212349,FALSE,"Congenital myotonia, autosomal dominant form",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4212562,FALSE,Perineal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4215284,FALSE,Dilated cardiomyopathy due to granuloma,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4217551,FALSE,Secondary restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4218771,FALSE,Dilated cardiomyopathy caused by drug,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4219376,FALSE,Dilated cardiomyopathy due to hemochromatosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4221408,FALSE,Familial hypokalemic periodic paralysis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4222754,FALSE,Familial normokalemic periodic paralysis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4222765,FALSE,Primary familial hypertrophic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4223017,FALSE,Hypertrophic cardiomyopathy secondary to neuromuscular disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4224935,FALSE,Dilated cardiomyopathy due to nutritional deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4224937,FALSE,Obstructed ischiorectal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4225077,FALSE,Dilated cardiomyopathy due to protozoan myocarditis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4225117,FALSE,Restrictive cardiomyopathy due to mucopolysaccharidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4227734,FALSE,Partial thenar atrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4229830,FALSE,Strain of trapezius muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4232495,FALSE,Primary cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4233941,FALSE,Congenital anomaly of skeletal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4234537,FALSE,Dilated cardiomyopathy secondary to electrolyte deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4235779,FALSE,Strain of neck muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4236332,FALSE,Primary restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4236361,FALSE,Traumatic torticollis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4240023,FALSE,Benign neoplasm of muscle of buttock,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4240024,FALSE,Benign neoplasm of muscle of head,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4240025,FALSE,Benign neoplasm of muscle of neck,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4240027,FALSE,Benign neoplasm of muscle of upper limb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4240028,FALSE,Benign neoplasm of muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4240233,FALSE,Dilated cardiomyopathy due to amyloidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4240306,FALSE,Dilated cardiomyopathy due to polyarteritis nodosa,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4241644,FALSE,Benign neoplasm of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4242362,FALSE,Benign neoplasm of muscle of face,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4242363,FALSE,Benign neoplasm of muscle of lower limb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4242364,FALSE,Benign neoplasm of muscle of pelvis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4242365,FALSE,Benign neoplasm of muscle of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4242366,FALSE,Benign neoplasm of muscle of shoulder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4242693,FALSE,Perineal laceration involving vaginal muscles,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4242808,FALSE,Benign neoplasm of muscle of inguinal region,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4243215,FALSE,Distal muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4243435,FALSE,Benign neoplasm of muscle of abdomen,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -347,13 +245,9 @@ myopathy,Myopathy,condition,4243436,FALSE,Benign neoplasm of muscle of hip,SNOME
 myopathy,Myopathy,condition,4243437,FALSE,Benign neoplasm of muscle of thorax,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4243438,FALSE,Benign neoplasm of muscle of trunk,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4243769,FALSE,Mitochondrial-lipid-glycogen storage myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4243983,FALSE,Dilated cardiomyopathy due to glycogen storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4245506,FALSE,Dilated cardiomyopathy due to familial storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4246133,FALSE,Primary malignant neoplasm of muscle of hip,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4246134,FALSE,Primary malignant neoplasm of muscle of inguinal region,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4246135,FALSE,Primary malignant neoplasm of muscle of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4246673,FALSE,Hypertrophic cardiomyopathy secondary to hyperthyroidism,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4247261,FALSE,Dilated cardiomyopathy due to sarcoidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4247337,FALSE,Primary malignant neoplasm of muscle of thorax,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4247802,FALSE,Muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4247825,FALSE,Primary malignant neoplasm of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -364,33 +258,20 @@ myopathy,Myopathy,condition,4247908,FALSE,Congenital absence of diaphragm,SNOMED
 myopathy,Myopathy,condition,4248081,FALSE,Metastatic malignant neoplasm to muscle of lower limb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4248082,FALSE,Metastatic malignant neoplasm to muscle of neck,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4248182,FALSE,Metastatic malignant neoplasm to muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4249303,FALSE,Obstructed diaphragmatic hernia with gangrene,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4250174,FALSE,Denervation atrophy of muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4251051,FALSE,Dilated cardiomyopathy due to malignancy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4258681,FALSE,Dilated cardiomyopathy due to fungal myocarditis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4261970,FALSE,Familial cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4262911,FALSE,Dilated cardiomyopathy due to dermatomyositis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4268155,FALSE,Congenital hourglass stomach,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4268879,FALSE,Congenital fibrosis syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4269448,FALSE,Dilated cardiomyopathy due to systemic lupus erythematosus,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4270625,FALSE,Primary idiopathic hypertrophic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4270789,FALSE,Hereditary hollow viscus myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4273369,FALSE,Restrictive cardiomyopathy secondary to glycogen storage disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4273401,FALSE,Dilated cardiomyopathy due to infiltration,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4274635,FALSE,Primary idiopathic restrictive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4280235,FALSE,Strain of thoracic region,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4288868,FALSE,Nonobstructive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4290767,FALSE,Congenital eventration of right crus of diaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4294833,FALSE,Cloquet's hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4294859,FALSE,Congenital fibrosis of inferior rectus muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4296473,FALSE,Duchenne muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4296494,FALSE,Denervation atrophy of tongue,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4297316,FALSE,Restrictive cardiomyopathy secondary to granulomas,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4297463,FALSE,Oculopharyngeal muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4301289,FALSE,Eosinophilia-myalgia syndrome from tryptophan,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4302459,FALSE,Erb's muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4302678,FALSE,Congenital absence of skeletal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4307028,FALSE,FH: Cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,4308668,FALSE,Becker muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4311485,FALSE,Primary malignant neoplasm of muscle of abdomen,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4311486,FALSE,Primary malignant neoplasm of muscle of buttock,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -406,7 +287,6 @@ myopathy,Myopathy,condition,4312552,FALSE,Metastatic malignant neoplasm to muscl
 myopathy,Myopathy,condition,4312553,FALSE,Metastatic malignant neoplasm to muscle of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4312554,FALSE,Metastatic malignant neoplasm to muscle of shoulder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4312555,FALSE,Metastatic malignant neoplasm to muscle of upper limb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4313305,FALSE,Dilated cardiomyopathy due to infectious disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4313646,FALSE,Neoplasm of uncertain behavior of muscle of abdomen,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4313647,FALSE,Neoplasm of uncertain behavior of muscle of neck,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4313648,FALSE,Neoplasm of uncertain behavior of muscle of shoulder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -415,7 +295,6 @@ myopathy,Myopathy,condition,4313794,FALSE,Metastatic malignant neoplasm to muscl
 myopathy,Myopathy,condition,4313795,FALSE,Metastatic malignant neoplasm to muscle of head,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4313796,FALSE,Metastatic malignant neoplasm to muscle of pelvis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,4313797,FALSE,Metastatic malignant neoplasm to muscle of thorax,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4314400,FALSE,Dilated cardiomyopathy due to mucopolysaccharidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4315528,FALSE,Neoplasm of uncertain behavior of muscle of inguinal region,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4315529,FALSE,Neoplasm of uncertain behavior of muscle of pelvis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4315530,FALSE,Neoplasm of uncertain behavior of muscle of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -439,7 +318,6 @@ myopathy,Myopathy,condition,4328879,FALSE,Volkmann ischemic contracture followin
 myopathy,Myopathy,condition,4339191,FALSE,Intermuscular hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4340500,FALSE,Familial hypertrophy of sphincter of Oddi,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4340514,FALSE,Perineal incisional hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4340519,FALSE,Traumatic diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4342897,FALSE,Central tendon hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4343683,FALSE,Congenital erector pili hamartoma,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4343926,FALSE,Polymyositis with malignant disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -467,8 +345,6 @@ myopathy,Myopathy,condition,4344607,FALSE,Western type of congenital muscular dy
 myopathy,Myopathy,condition,4344608,FALSE,Ullrich congenital muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4345481,FALSE,Muscular dystrophy not predominantly limb girdle in distribution,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4345563,FALSE,X-linked muscular dystrophy not predominantly limb girdle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,4345564,FALSE,Benign scapuloperoneal muscular dystrophy with cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,4345565,FALSE,Severe scapuloperoneal muscular dystrophy with cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4345571,FALSE,Benign acute myositis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4345579,FALSE,Familial paroxysmal rhabdomyolysis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,4347183,FALSE,X-linked limb girdle muscular dystrophy with normal dystrophin,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -485,8 +361,6 @@ myopathy,Myopathy,condition,4347282,FALSE,Congenital myopathy with fiber type di
 myopathy,Myopathy,condition,4347283,FALSE,Congenital myopathy with uniform fiber type,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35608124,FALSE,Symptomatic form of muscular dystrophy of Duchenne and Becker in female carrier,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35614921,FALSE,Congenital absence of right hemidiaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,35615148,FALSE,Cardiomyopathy caused by drug,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,35621979,FALSE,"Encephalopathy, hypertrophic cardiomyopathy, renal tubular disease syndrome",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35622006,FALSE,Congenital muscular dystrophy with hyperlaxity,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35622007,FALSE,Congenital myopathy with myasthenic-like onset,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35622034,FALSE,Lethal congenital contracture syndrome type 5,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -498,9 +372,7 @@ myopathy,Myopathy,condition,35622874,FALSE,"RRM2B-related mitochondrial DNA depl
 myopathy,Myopathy,condition,35623097,FALSE,Mitochondrial DNA depletion syndrome encephalomyopathic form,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35623098,FALSE,FBXL4-related encephalomyopathic mitochondrial DNA depletion syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35623822,FALSE,Lethal infantile mitochondrial myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,35624231,FALSE,Familial dilated cardiomyopathy with conduction defect due to LMNA mutation,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,35624533,FALSE,Congenital absence of left hemidiaphragm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36303523,FALSE,Kansas City Cardiomyopathy Questionnaire - 12 item [KCCQ-12],LOINC,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,36674283,FALSE,Congenital muscular dystrophy due to LMNA mutation,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36674391,FALSE,X-linked myopathy with postural muscle atrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36674477,FALSE,Neonatal dermatomyositis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -510,9 +382,6 @@ myopathy,Myopathy,condition,36675030,FALSE,Congenital muscular dystrophy with in
 myopathy,Myopathy,condition,36675038,FALSE,Autosomal recessive lower motor neuron disease with childhood onset,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36675042,FALSE,"Hereditary fibrosing poikiloderma, tendon contractures, myopathy, pulmonary fibrosis syndrome",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36675058,FALSE,Autosomal dominant limb-girdle muscular dystrophy type 1H,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36675150,FALSE,Mitochondrial hypertrophic cardiomyopathy with lactic acidosis due to MTO1 deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36675174,FALSE,Hypertrophic cardiomyopathy and renal tubular disease due to mitochondrial DNA mutation,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36675178,FALSE,Infantile hypertrophic cardiomyopathy due to MRPL44 deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36676395,FALSE,Obstructed perineal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36676396,FALSE,Perineal hernia with gangrene,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36676398,FALSE,Irreducible perineal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -549,13 +418,6 @@ myopathy,Myopathy,condition,36686511,FALSE,Injury of muscle of left foot,SNOMED,
 myopathy,Myopathy,condition,36686515,FALSE,Strain of muscle of right lower leg,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36686516,FALSE,Strain of muscle of left lower leg,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36687021,FALSE,Bilateral atrophy of muscle of lower legs,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36712757,FALSE,Cardiomyopathy due to hypertension,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36712927,FALSE,Congestive heart failure stage C due to ischemic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36712928,FALSE,Congestive heart failure stage B due to ischemic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36712929,FALSE,Systolic heart failure stage C due to ischemic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36713473,FALSE,"Congenital cataract, hypertrophic cardiomyopathy, mitochondrial myopathy syndrome",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36713480,FALSE,Glycogen storage disease with severe cardiomyopathy due to glycogenin deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36713761,FALSE,Hypertrophic cardiomyopathy with hypotonia and lactic acidosis syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36713857,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2E,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714090,FALSE,Atrophy of quadriceps femoris muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714091,FALSE,Atrophy of trapezius muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -563,12 +425,9 @@ myopathy,Myopathy,condition,36714092,FALSE,Atrophy of temporalis muscle,SNOMED,M
 myopathy,Myopathy,condition,36714093,FALSE,Atrophy of pectoral muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714094,FALSE,Atrophy of interosseous muscle of hand,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714095,FALSE,Atrophy of gastrocnemius muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36714157,FALSE,Progressive sensorineural hearing loss and hypertrophic cardiomyopathy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36714240,FALSE,Microcephalus cardiomyopathy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714255,FALSE,Malignant hyperthermia with arthrogryposis and torticollis syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714338,FALSE,Benign paroxysmal torticollis of infancy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714540,FALSE,Vici syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36714549,FALSE,Wooly hair and palmoplantar keratoderma with dilated cardiomyopathy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714666,FALSE,Autosomal dominant limb girdle muscular dystrophy type 1A,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36714667,FALSE,Autosomal dominant limb girdle muscular dystrophy type 1C,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,36714668,FALSE,Autosomal dominant limb girdle muscular dystrophy type 1D,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -577,8 +436,6 @@ myopathy,Myopathy,condition,36714670,FALSE,Autosomal dominant limb girdle muscul
 myopathy,Myopathy,condition,36714671,FALSE,Autosomal dominant limb girdle muscular dystrophy type 1G,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36715054,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2G,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36715055,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2K,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36715121,FALSE,Cardiomyopathy with cataract and hip spine disease syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36715122,FALSE,Cardiomyopathy and renal anomaly syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36715466,FALSE,Congenital absence of gastric muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36715613,FALSE,Laceration of muscle of head,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36716065,FALSE,Strain of muscle of anterior chest wall,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -588,17 +445,10 @@ myopathy,Myopathy,condition,36716671,FALSE,Strain of muscle of wrist,SNOMED,Myop
 myopathy,Myopathy,condition,36717072,FALSE,Atrophy of latissimus dorsi muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36717073,FALSE,Atrophy of deltoid muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36717148,FALSE,Congenital chalasia of esophagus,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36717359,FALSE,Systolic heart failure stage B due to ischemic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,36717700,FALSE,Atrophy of gluteus maximus muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36717720,FALSE,Dilated cardiomyopathy with hypergonadotropic hypogonadism syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,36717761,FALSE,Tubular renal disease with cardiomyopathy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37017276,FALSE,Cardiomyopathy co-occurrent with human immunodeficiency virus infection,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37108569,FALSE,Injury of diaphragm during surgery,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37108733,FALSE,Strain of muscle of left posterior lower leg,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37109462,FALSE,Family history of Steinert myotonic dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,37109579,FALSE,Epidermolysis bullosa simplex with muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37109644,FALSE,Muscular dystrophy Selcen type,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37109990,FALSE,Sensorineural deafness with dilated cardiomyopathy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110070,FALSE,Mitochondrial myopathy with sideroblastic anemia syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110185,FALSE,"Hereditary inclusion body myopathy, joint contracture, ophthalmoplegia syndrome",SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110596,FALSE,Injury of muscle of thorax,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -628,7 +478,6 @@ myopathy,Myopathy,condition,37110690,FALSE,Strain of muscle of head,SNOMED,Myopa
 myopathy,Myopathy,condition,37110697,FALSE,Injury of muscle of neck,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110701,FALSE,Laceration of muscle of neck,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110717,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2O,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37110890,FALSE,Cirrhotic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110894,FALSE,Congenital muscular dystrophy Paradas type,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37110924,FALSE,Adult-onset chronic progressive external ophthalmoplegia with mitochondrial myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37111243,FALSE,Autosomal dominant myoglobinuria,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -665,7 +514,6 @@ myopathy,Myopathy,condition,37117231,FALSE,Injury of extensor muscle of finger a
 myopathy,Myopathy,condition,37117235,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2J,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37118007,FALSE,Strain of intrinsic muscle of thumb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37118008,FALSE,Strain of intrinsic muscle of finger,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37119055,FALSE,Maternally inherited cardiomyopathy and hearing loss syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37119071,FALSE,Hereditary hyperekplexia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37119164,FALSE,Laceration of muscle of thorax,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37119166,FALSE,Injury of muscle at upper arm level,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -713,14 +561,11 @@ myopathy,Myopathy,condition,37310075,FALSE,Laceration of muscle of right forearm
 myopathy,Myopathy,condition,37310087,FALSE,Laceration of muscle of left upper arm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37311114,FALSE,Autosomal recessive progressive external ophthalmoplegia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37311116,FALSE,Autosomal dominant progressive external ophthalmoplegia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37312019,FALSE,Diabetic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37312596,FALSE,Rheumatic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37395781,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2D,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37395782,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2A,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37395841,FALSE,Lethal congenital contracture syndrome type 2,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37395848,FALSE,Congenital muscular dystrophy with infantile cataract and hypogonadism syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37395855,FALSE,Familial partial lipodystrophy Dunnigan type,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37396000,FALSE,Transthyretin related familial amyloid cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37396333,FALSE,Hand muscle strain,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37396784,FALSE,Genetic recurrent myoglobinuria,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37397521,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2F,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -729,27 +574,20 @@ myopathy,Myopathy,condition,37397523,FALSE,Autosomal recessive limb girdle muscu
 myopathy,Myopathy,condition,37397524,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2I,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37397548,FALSE,TMEM70 related mitochondrial encephalo-cardio-myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37397550,FALSE,Mitochondrial neurogastrointestinal encephalomyopathy syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,37398931,FALSE,Tropical endomyocardial fibrosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37399011,FALSE,Autosomal dominant centronuclear myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37399401,FALSE,Autosomal recessive limb girdle muscular dystrophy type 2C,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,37399476,FALSE,Familial isolated arrhythmogenic right ventricular dysplasia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,40479589,FALSE,Takotsubo cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40480217,FALSE,Atrophy of skeletal muscle of pelvis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40481325,FALSE,Strain of muscle and/or tendon of lower leg,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40481837,FALSE,Strain of muscle of face,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40482209,FALSE,Strain of muscle and/or tendon of elbow region,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40482683,FALSE,Strain of muscle and/or tendon of forearm,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,40483134,FALSE,Strain of muscle and/or tendon of thigh,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,40483296,FALSE,Hypertrophic cardiomyopathy associated with another disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
-myopathy,Myopathy,condition,40486607,FALSE,Congenital posterolateral diaphragmatic hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40486906,FALSE,Strain of infraspinatus muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40486907,FALSE,Strain of supraspinatus muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,40487104,FALSE,Right ventricular myocardial noncompaction cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,40487105,FALSE,Left ventricular myocardial noncompaction cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40487824,FALSE,Traumatic injury of popliteus muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40491902,FALSE,Mitochondrial encephalomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,40625963,FALSE,Ischiorectal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,40769285,FALSE,Cardiomyopathy [Reported],LOINC,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,42535719,FALSE,Injury of intrinsic muscle of thumb,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,42535724,FALSE,Laceration of adductor muscle of thigh,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,42535726,FALSE,Laceration of posterior muscle of thigh,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
@@ -793,53 +631,18 @@ myopathy,Myopathy,condition,42606061,FALSE,NA,NA,Myopathy_difference,reviewed_se
 myopathy,Myopathy,condition,42709935,FALSE,Type 3a third degree laceration of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,42709936,FALSE,Type 3b third degree laceration of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,42709937,FALSE,Type 3c third degree laceration of perineum,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,42869696,FALSE,Kansas City Cardiomyopathy Questionnaire [KCCQ],LOINC,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
-myopathy,Myopathy,condition,42872390,FALSE,Nonischemic congestive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,42873049,FALSE,Strain of hamstring muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020652,FALSE,Inflammatory cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020654,FALSE,Valvular cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020656,FALSE,Pacing-induced cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020658,FALSE,Hypertrophic cardiomyopathy with genetic marker,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020659,FALSE,Dilated cardiomyopathy with genetic marker,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020660,FALSE,Ischemic dilated cardiomyopathy due to coronary artery disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020666,FALSE,Mitochondrial cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020667,FALSE,Histiocytoid mitochondrial cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020668,FALSE,Hypertrophic mitochondrial cardiomyopathy associated with cataracts and lactic acidosis,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020669,FALSE,Fatal infantile mitochondrial cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020781,FALSE,Fetal cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020782,FALSE,Fetal hypertrophic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020783,FALSE,Fetal hypertrophic cardiomyopathy due to twin to twin transfusion syndrome,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020784,FALSE,Fetal hypertrophic cardiomyopathy associated with renal disease,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43020785,FALSE,Fetal dilated cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43021299,FALSE,Histiocytoid mitochondrial cardiomyopathy due to cytochrome aa3 deficiency,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43021902,FALSE,Cardiomyopathy due to neuromuscular disorder,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43021903,FALSE,Ventricular myocardial noncompaction cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43021905,FALSE,Hypertrophic mitochondrial cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,43021906,FALSE,Maternally inherited mitochondrial cardiomyopathy and myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,44782428,FALSE,Congestive heart failure due to cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,44782849,FALSE,Tibial muscular dystrophy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,44783374,FALSE,Neoplasm of muscle of mastication,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,44783568,FALSE,Secondary nonischemic congestive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,44783947,FALSE,Neoplasm of skeletal muscle,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,44784145,FALSE,Primary hypertrophic cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,44788721,FALSE,FH: Hypertrophic obstructive cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,standard,Myopathy_difference
 myopathy,Myopathy,condition,44806493,FALSE,Injury of muscle of upper back,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,44806512,FALSE,Injury of muscle of hand,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,44806514,FALSE,Injury of muscle of thigh,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,44806515,FALSE,Injury of muscle of lower leg,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,44806516,FALSE,Injury of muscle of foot,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,44807892,FALSE,Amyloid cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,45757557,FALSE,Cardiomyopathy due to viral infection,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,45763777,FALSE,Congenital velopharyngeal dysfunction,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,45765411,FALSE,Early onset myopathy with fatal cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,45765437,FALSE,Hereditary myopathy with early respiratory failure,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,45765443,FALSE,Idiopathic inflammatory myopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,45765475,FALSE,Dilated cardiomyopathy 3B,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,45766167,FALSE,Heart failure with reduced ejection fraction due to cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,45766382,FALSE,TK2-related mitochondrial deoxyribonucleic acid depletion syndrome myopathic form,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,45766963,FALSE,Fetal hypertrophic cardiomyopathy due to maternal diabetes mellitus,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
 myopathy,Myopathy,condition,45769863,FALSE,Female perineal hernia,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,45771323,FALSE,Mitral valve regurgitation due to cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,46269894,FALSE,Cardiomyopathy due to diphtheria,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference
-myopathy,Myopathy,condition,46270605,FALSE,History of cardiomyopathy,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Observation,non-standard,Myopathy_difference
 myopathy,Myopathy,condition,46273300,FALSE,Spasmodic torticollis due to infection,SNOMED,Myopathy_difference,reviewed_seed,Imported from master codelists,Condition,standard,Myopathy_difference

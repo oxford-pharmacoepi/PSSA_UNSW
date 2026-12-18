@@ -31,7 +31,52 @@ protocolPairs <- readr::read_csv(
 
 result <- omopgenerics::importSummarisedResult(file.path(getwd(), "data"))
 data <- prepareResult(result, resultList)
+
+numericBaselineLevels <- data$summarise_characteristics$group_level[
+  data$summarise_characteristics$group_name == "cohort_name" &
+    grepl("^cohort_[0-9]+$", data$summarise_characteristics$group_level)
+]
+if (length(numericBaselineLevels) > 0) {
+  cohortFolder <- file.path(getwd(), "..", "Cohorts")
+  drugCohortNames <- list.files(
+    cohortFolder,
+    pattern = "[.]csv$",
+    full.names = TRUE
+  ) |>
+    purrr::map_dfr(
+      ~ readr::read_csv(.x, show_col_types = FALSE) |>
+        dplyr::select("cohort_name", "cohort_domain") |>
+        dplyr::distinct()
+    ) |>
+    dplyr::filter(.data$cohort_domain == "drug") |>
+    dplyr::distinct(.data$cohort_name) |>
+    dplyr::arrange(.data$cohort_name) |>
+    dplyr::pull(.data$cohort_name)
+  cohortNameMap <- stats::setNames(
+    drugCohortNames,
+    paste0("cohort_", seq_along(drugCohortNames))
+  )
+  unmatchedLevels <- setdiff(unique(numericBaselineLevels), names(cohortNameMap))
+  if (length(unmatchedLevels) > 0) {
+    stop(
+      "Numbered baseline cohorts do not match the drug cohort definitions: ",
+      paste(unmatchedLevels, collapse = ", ")
+    )
+  }
+  replaceRows <- data$summarise_characteristics$group_name == "cohort_name" &
+    data$summarise_characteristics$group_level %in% names(cohortNameMap)
+  data$summarise_characteristics$group_level[replaceRows] <- unname(
+    cohortNameMap[data$summarise_characteristics$group_level[replaceRows]]
+  )
+}
+
 values <- getValues(result, resultList)
+if (exists("cohortNameMap")) {
+  cohortChoices <- values$summarise_characteristics_cohort_name
+  numberedChoices <- cohortChoices %in% names(cohortNameMap)
+  cohortChoices[numberedChoices] <- unname(cohortNameMap[cohortChoices[numberedChoices]])
+  values$summarise_characteristics_cohort_name <- unique(cohortChoices)
+}
 
 sequenceProtocolPairs <- data[["sequence_ratios"]] |>
   omopgenerics::splitAll() |>

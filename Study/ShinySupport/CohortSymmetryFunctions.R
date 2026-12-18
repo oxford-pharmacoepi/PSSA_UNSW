@@ -52,7 +52,8 @@ classifySequenceRatioEvidence <- function(data) {
       observed_direction = dplyr::case_when(
         is.na(.data$point_estimate) | is.na(.data$lower_CI) |
           is.na(.data$upper_CI) ~ "Unavailable",
-        .data$invalid_interval ~ "Invalid interval",
+        .data$invalid_interval | !is.finite(.data$point_estimate) |
+          !is.finite(.data$lower_CI) | !is.finite(.data$upper_CI) ~ "Invalid interval",
         .data$lower_CI > 1 ~ "Above 1",
         .data$upper_CI < 1 ~ "Below 1",
         TRUE ~ "Includes 1"

@@ -394,7 +394,8 @@ classifySequenceRatioEvidence <- function(data) {
       observed_direction = dplyr::case_when(
         is.na(.data$point_estimate) | is.na(.data$lower_CI) |
           is.na(.data$upper_CI) ~ "Unavailable",
-        .data$invalid_interval ~ "Invalid interval",
+        .data$invalid_interval | !is.finite(.data$point_estimate) |
+          !is.finite(.data$lower_CI) | !is.finite(.data$upper_CI) ~ "Invalid interval",
         .data$lower_CI > 1 ~ "Above 1",
         .data$upper_CI < 1 ~ "Below 1",
         TRUE ~ "Includes 1"
@@ -938,7 +939,8 @@ sequencePerformanceMetrics <- function(data) {
   data |>
     dplyr::filter(
       .data$benchmark_pair == "Yes",
-      .data$expected_association %in% c("positive", "negative")
+      .data$expected_association %in% c("positive", "negative"),
+      .data$observed_direction %in% c("Above 1", "Below 1", "Includes 1")
     ) |>
     dplyr::group_by(
       .data$cdm_name, .data$marker_label, .data$analysis_id,
@@ -970,6 +972,7 @@ sequencePerformanceMetrics <- function(data) {
       false_negative = .data$n_positive - .data$true_positive,
       sensitivity = safeRatio(.data$true_positive, .data$n_positive),
       specificity = safeRatio(.data$true_negative, .data$n_negative),
+      binary_specificity = safeRatio(.data$n_negative - .data$false_positive, .data$n_negative),
       false_positive_rate = safeRatio(.data$false_positive, .data$n_negative),
       false_negative_rate = safeRatio(.data$false_negative, .data$n_positive),
       ppv = safeRatio(
@@ -997,10 +1000,11 @@ sequencePerformanceTable <- function(data) {
       Sensitivity = scales::percent(.data$sensitivity, accuracy = 0.1),
       `False-negative rate` = scales::percent(.data$false_negative_rate, accuracy = 0.1),
       `Negative controls` = .data$n_negative,
-      Specificity = scales::percent(.data$specificity, accuracy = 0.1),
+      `Strict below-1 rate` = scales::percent(.data$specificity, accuracy = 0.1),
+      `Binary specificity` = scales::percent(.data$binary_specificity, accuracy = 0.1),
       `False-positive rate` = scales::percent(.data$false_positive_rate, accuracy = 0.1),
       PPV = scales::percent(.data$ppv, accuracy = 0.1),
-      NPV = scales::percent(.data$npv, accuracy = 0.1),
+      `NPV among below-1 results` = scales::percent(.data$npv, accuracy = 0.1),
       Inconclusive = .data$inconclusive
     )
   DT::datatable(
@@ -1030,7 +1034,7 @@ cohortSymmetryPerformancePlot <- function(data, designFamily = c("windows", "bla
     dplyr::mutate(
       metric = dplyr::recode(
         .data$metric,
-        sensitivity = "Sensitivity", specificity = "Specificity"
+        sensitivity = "Sensitivity", specificity = "Strict below-1 rate"
       ),
       design = factor(unname(designMap[.data$analysis_id]), levels = unname(designMap)),
       analysis_group = paste0(.data$cdm_name, " - ", .data$marker_label),
@@ -1199,9 +1203,13 @@ cohortSymmetrySensitivityMap <- function(data) {
         )
       ),
       ci_excludes_one = .data$observed_direction %in% c("Above 1", "Below 1"),
-      colour_value = pmin(.data$point_estimate, 4),
+      colour_value = dplyr::if_else(
+        .data$observed_direction %in% c("Invalid interval", "Unavailable"),
+        NA_real_, pmin(.data$point_estimate, 4)
+      ),
       outlier_class = dplyr::case_when(
-        is.infinite(.data$point_estimate) | .data$point_estimate > 10 ~ "Extreme >10",
+        .data$observed_direction %in% c("Invalid interval", "Unavailable") ~ NA_character_,
+        .data$point_estimate > 10 ~ "Extreme >10",
         .data$point_estimate > 4 ~ "High >4",
         TRUE ~ NA_character_
       ),
@@ -1268,8 +1276,8 @@ cohortSymmetryConfigurablePlot <- function(data, facetBy = NULL,
       pair = stats::reorder(.data$pair, .data$point_estimate),
       expected_association = factor(
         .data$expected_association,
-        levels = c("positive", "negative", "unknown"),
-        labels = c("Positive control", "Negative control", "Exploratory / unknown")
+        levels = c("positive", "negative", "unknown", "uncertain"),
+        labels = c("Positive control", "Negative control", "Exploratory / unknown", "Uncertain reference pair")
       ),
       tooltip = paste0(
         .data$pair, "<br>", .data$analysis_short,

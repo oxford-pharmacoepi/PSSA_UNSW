@@ -15,3 +15,7 @@ nausea_or_vomiting,Nausea or vomiting,condition,42868877,FALSE,I have nausea in 
 nausea_or_vomiting,Nausea or vomiting,condition,44783646,FALSE,Intractable nausea and vomiting,SNOMED,Nausea,reviewed_seed,Imported from master codelists,Condition,standard,Nausea
 nausea_or_vomiting,Nausea or vomiting,condition,44806510,FALSE,Minimal nausea,SNOMED,Nausea,reviewed_seed,Imported from master codelists,Condition,standard,Nausea
 nausea_or_vomiting,Nausea or vomiting,condition,46236401,FALSE,"Patient has anorexia, nausea or vomiting in the past week [UPDRS]",LOINC,Nausea,reviewed_seed,Imported from master codelists,Observation,standard,Nausea
+nausea_or_vomiting,Nausea or vomiting,condition,27321,FALSE,Persistent vomiting,SNOMED,,reviewed_seed,Imported from master codelists,Condition,standard,nausea or vomiting
+nausea_or_vomiting,Nausea or vomiting,condition,441408,FALSE,Vomiting,SNOMED,,reviewed_seed,Imported from master codelists,Condition,standard,nausea or vomiting
+nausea_or_vomiting,Nausea or vomiting,condition,4083547,FALSE,Acute vomiting,SNOMED,,reviewed_seed,Imported from master codelists,Condition,standard,nausea or vomiting
+nausea_or_vomiting,Nausea or vomiting,condition,4096715,FALSE,Vomiting symptom,SNOMED,,reviewed_seed,Imported from master codelists,Condition,standard,nausea or vomiting

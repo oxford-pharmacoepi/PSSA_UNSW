@@ -5,10 +5,8 @@ cough,Cough,condition,4000163,FALSE,Cough on exercise,SNOMED,coughCodes,reviewed
 cough,Cough,condition,4009383,FALSE,Cough suppression,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4009942,FALSE,Postural cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4021673,FALSE,Unable to cough up sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4023177,FALSE,Able to cough up sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4038519,FALSE,Dry cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4048098,FALSE,Cough with fever,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4048218,FALSE,Cough reflex absent,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4048759,FALSE,Brassy cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4058584,FALSE,Evening cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4059017,FALSE,Productive cough-yellow sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
@@ -25,18 +23,11 @@ cough,Cough,condition,4087178,FALSE,Unable to cough,SNOMED,coughCodes,reviewed_s
 cough,Cough,condition,4090569,FALSE,Painful cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4094147,FALSE,Cough when swallowing,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4102774,FALSE,Productive cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4103332,FALSE,Effective cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4109381,FALSE,Persistent cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4116781,FALSE,Difficulty in coughing up sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4116782,FALSE,Does not cough up sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4116989,FALSE,Allergic cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4117283,FALSE,Does cough up sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4122567,FALSE,Does cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4125451,FALSE,Does not cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4126096,FALSE,Croupy cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4128691,FALSE,Able to cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4128692,FALSE,Difficulty coughing,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4137418,FALSE,Able to cough voluntarily,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4144507,FALSE,Unable to cough voluntarily,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4144508,FALSE,Difficulty coughing voluntarily,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4167374,FALSE,Respiratory tract congestion and cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
@@ -49,14 +40,10 @@ cough,Cough,condition,4243802,FALSE,Hacking cough,SNOMED,coughCodes,reviewed_see
 cough,Cough,condition,4263877,FALSE,Smokers' cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4266667,FALSE,Bovine cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4266704,FALSE,Early morning cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4269128,FALSE,Finding related to ability to cough up sputum,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4269800,FALSE,Nocturnal cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4270340,FALSE,Increasing frequency of cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4271318,FALSE,Spasmodic cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4275649,FALSE,Finding related to ability to cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,4278454,FALSE,Finding related to ability to cough voluntarily,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,4323688,FALSE,Cough at rest,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
-cough,Cough,condition,35626061,FALSE,No cough strength,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,40482863,FALSE,Postviral cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,44789249,FALSE,Reflux cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes
 cough,Cough,condition,44806100,FALSE,Episodic dry cough,SNOMED,coughCodes,reviewed_seed,Imported from master codelists,Condition,standard,coughCodes

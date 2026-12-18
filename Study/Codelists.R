@@ -113,11 +113,11 @@ readStudyCodelists <- function(cohortFolder, pairPath) {
 
   invalidAssociations <- setdiff(
     unique(pairCsv$expected_association),
-    c("positive", "negative", "emerging")
+    c("positive", "negative", "emerging", "uncertain")
   )
   if (length(invalidAssociations) > 0) {
     stop(
-      "expected_association must be positive, negative, or emerging. Found: ",
+      "expected_association must be positive, negative, emerging, or uncertain. Found: ",
       paste(invalidAssociations, collapse = ", ")
     )
   }
@@ -139,7 +139,7 @@ readStudyCodelists <- function(cohortFolder, pairPath) {
         .data$expected_direction != "above_1") |
         (.data$expected_association == "negative" &
           .data$expected_direction != "not_above_1") |
-        (.data$expected_association == "emerging" &
+        (.data$expected_association %in% c("emerging", "uncertain") &
           .data$expected_direction != "unknown")
     )
   if (nrow(inconsistentDirections) > 0) {

@@ -2,7 +2,6 @@ cohort_name,cohort_label,cohort_domain,concept_id,include_descendants,concept_na
 acute_pancreatitis,Acute pancreatitis,condition,196628,FALSE,Mumps pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,199074,FALSE,Acute pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,763030,FALSE,Calculus of common bile duct with acute pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,non-standard,pancreatitis
-acute_pancreatitis,Acute pancreatitis,condition,4008556,FALSE,Pseudocyst of pancreas,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4026157,FALSE,Acute recurrent pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4026158,FALSE,Acute suppurative pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4049458,FALSE,Acute necrosis of pancreas,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
@@ -10,17 +9,12 @@ acute_pancreatitis,Acute pancreatitis,condition,4082334,FALSE,Post-ERCP acute pa
 acute_pancreatitis,Acute pancreatitis,condition,4088042,FALSE,Suppurative pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4121819,FALSE,Relapsing pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4124691,FALSE,Recurrent pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
-acute_pancreatitis,Acute pancreatitis,condition,4125494,FALSE,Pancytopenia with pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4147231,FALSE,Apoplectic pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
-acute_pancreatitis,Acute pancreatitis,condition,4164003,FALSE,Inflammation of ampulla of Vater,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
-acute_pancreatitis,Acute pancreatitis,condition,4171684,FALSE,Pleural effusion associated with pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,non-standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4185268,FALSE,Acute hemorrhagic pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4192640,FALSE,Pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4194916,FALSE,Hereditary pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
-acute_pancreatitis,Acute pancreatitis,condition,4211348,FALSE,Aplastic anemia associated with pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4241838,FALSE,Metabolic pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4243504,FALSE,Subacute pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
-acute_pancreatitis,Acute pancreatitis,condition,4262809,FALSE,Subcutaneous nodular fat necrosis in pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4262937,FALSE,Interstitial pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4303234,FALSE,Acute necrotizing pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis
 acute_pancreatitis,Acute pancreatitis,condition,4309439,FALSE,Infectious pancreatitis,SNOMED,pancreatitis,reviewed_seed,Imported from master codelists,Condition,standard,pancreatitis

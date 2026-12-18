@@ -1,34 +1,14 @@
 cohort_name,cohort_label,cohort_domain,concept_id,include_descendants,concept_name,vocabulary_id,concept_code,review_status,phenotype_note,domain_id,standard_concept,condition
-peripheral_edema,Peripheral oedema,condition,22350,FALSE,Edema of larynx,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,23799,FALSE,Pharynx or nasopharynx edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,201346,FALSE,Edema of penis,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,201907,FALSE,Edema of male genital organs,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,372903,FALSE,Retinal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,374950,FALSE,Edema of eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,376690,FALSE,Cerebral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,377875,FALSE,Idiopathic corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,380102,FALSE,Corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,380117,FALSE,Conjunctival edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,380720,FALSE,Secondary corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,432791,FALSE,Angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,433595,FALSE,Edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,435839,FALSE,Lymphedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,436010,FALSE,Heat edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,436702,FALSE,Pseudopapilledema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,441564,FALSE,Optic disc edema associated with retinal disorder,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,761524,FALSE,Papilledema of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,non-standard,Edema
-peripheral_edema,Peripheral oedema,condition,761525,FALSE,Papilledema of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,non-standard,Edema
-peripheral_edema,Peripheral oedema,condition,761570,FALSE,Microcystic edema of cornea of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,761571,FALSE,Microcystic edema of cornea of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,761572,FALSE,Edema of cornea of bilateral eyes,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,761573,FALSE,Edema of cornea of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,762385,FALSE,Edema of right eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,762386,FALSE,Edema of left eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,762400,FALSE,Periorbital edema of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,765062,FALSE,Lymphedema of bilateral upper limbs,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,765087,FALSE,Edema of cornea of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,765506,FALSE,Periorbital edema of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,1340248,FALSE,Exacerbation of angioedema,OMOP Extension,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,1340321,FALSE,Exacerbation of edema,OMOP Extension,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,1340432,FALSE,Exacerbation of peripheral edema,OMOP Extension,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3043344,FALSE,Edema [Minimum Data Set],LOINC,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
@@ -37,28 +17,15 @@ peripheral_edema,Peripheral oedema,condition,3170605,FALSE,NA,NA,Edema,reviewed_
 peripheral_edema,Peripheral oedema,condition,3175599,FALSE,NA,NA,Edema,reviewed_seed,Imported from master codelists,NA,NA,Edema
 peripheral_edema,Peripheral oedema,condition,3654235,FALSE,Bilateral feet edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3654345,FALSE,Edema of abdomen,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3655089,FALSE,Respiratory angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3655098,FALSE,Angioedema of eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3655099,FALSE,Angioedema of lip,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3655137,FALSE,Acute edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3655268,FALSE,Generalized edema due to fluid overload,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3655493,FALSE,Edema of esophagus,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3656022,FALSE,Edema of vocal cord,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3656887,FALSE,Edema of right orbit,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3656971,FALSE,Edema of left orbit,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3657020,FALSE,Edema of right lower eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3657051,FALSE,Bilateral edema of orbits,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3657789,FALSE,Bilateral edema of upper eyelids,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3657790,FALSE,Bilateral edema of lower eyelids,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3657791,FALSE,Edema of corneal stroma of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3657792,FALSE,Edema of corneal stroma of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3657793,FALSE,Bilateral edema of corneal stroma of eyes,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3661528,FALSE,Angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3661559,FALSE,Drug-induced angioedema-urticaria,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,3662351,FALSE,Bilateral microcystic edema of cornea,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,3662401,FALSE,Edema of left lower eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4003006,FALSE,Edema of oral vestibule,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4009044,FALSE,Edema of glottis,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4009381,FALSE,Edema of hand,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4010007,FALSE,Edema of the upper extremity,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4010009,FALSE,Edema of thumb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
@@ -75,35 +42,22 @@ peripheral_edema,Peripheral oedema,condition,4024297,FALSE,Nasal mucosa edematou
 peripheral_edema,Peripheral oedema,condition,4026047,FALSE,Sacral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4032595,FALSE,Idiopathic scrotal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4032895,FALSE,Lymphedema of face,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4043946,FALSE,Leukedema of tongue,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4048793,FALSE,Vasogenic cerebral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4049236,FALSE,Edema of uvula,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4054198,FALSE,Non-pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4056883,FALSE,Edema of pharynx,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4081073,FALSE,Vibratory angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4082015,FALSE,Edema of ear canal,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4083996,FALSE,Drug-aggravated angioedema-urticaria,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4083997,FALSE,NSAID-induced angioedema-urticaria,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4083998,FALSE,Aspirin-induced angioedema-urticaria,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4084172,FALSE,Chemical-aggravated angioedema-urticaria,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4086676,FALSE,Swelling or edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,non-standard,Edema
 peripheral_edema,Peripheral oedema,condition,4087149,FALSE,Dependent edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4087152,FALSE,Edema of structure within eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4087153,FALSE,Widespread retinal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4094011,FALSE,Fine corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4094012,FALSE,Abdominal wall edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4094513,FALSE,Ankle edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4095994,FALSE,Traumatic generalized cerebral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4095997,FALSE,Edema of thoracic cord,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4096619,FALSE,Edema of cervical cord,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4096620,FALSE,Edema of lumbar cord,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4096621,FALSE,Edema of sacral cord,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4101027,FALSE,Subconjunctival edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4101821,FALSE,Edema of prepuce,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,non-standard,Edema
 peripheral_edema,Peripheral oedema,condition,4102122,FALSE,Genital edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4102131,FALSE,Gravitational edema of leg,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4102320,FALSE,Chronic acquired lymphedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4105178,FALSE,Cystoid macular edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4109678,FALSE,Pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4121791,FALSE,Lipedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4124333,FALSE,Edema of clitoris,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
@@ -114,22 +68,14 @@ peripheral_edema,Peripheral oedema,condition,4131335,FALSE,Stomal edema,SNOMED,E
 peripheral_edema,Peripheral oedema,condition,4136481,FALSE,Under care of lymphedema care nurse,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4141850,FALSE,Referral to lymphedema care nurse,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4147210,FALSE,Lymphatic edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4154456,FALSE,Localized retinal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4155910,FALSE,Generalized edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4158343,FALSE,Peripheral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4159367,FALSE,Edema of nipple,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4159968,FALSE,Corneal stromal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4161207,FALSE,ACE inhibitor-aggravated angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4171917,FALSE,Localized edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4172672,FALSE,Edema of skeletal muscle,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4173563,FALSE,Pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4175817,FALSE,Massive edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4177665,FALSE,Periorbital edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4179625,FALSE,Subglottic edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4182393,FALSE,Peripheral retinal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4189298,FALSE,Corneal epithelial edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4189299,FALSE,Bullous corneal epithelial edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4195046,FALSE,Clinically significant macular edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4195595,FALSE,Localized edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4195695,FALSE,Leukedema of mouth,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4196943,FALSE,Edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
@@ -139,10 +85,8 @@ peripheral_edema,Peripheral oedema,condition,4205497,FALSE,Lymphedema of limb,SN
 peripheral_edema,Peripheral oedema,condition,4217627,FALSE,Edema of the tongue,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4220064,FALSE,Peripheral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4222079,FALSE,4+ pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4222260,FALSE,Idiopathic urticaria and/or angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4222414,FALSE,Non-pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4222871,FALSE,2+ pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4223489,FALSE,Idiopathic angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4227224,FALSE,1+ pitting edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4230799,FALSE,Edema of scrotum,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4231570,FALSE,Cardiac edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
@@ -157,29 +101,19 @@ peripheral_edema,Peripheral oedema,condition,4252207,FALSE,Acute edema,SNOMED,Ed
 peripheral_edema,Peripheral oedema,condition,4263453,FALSE,Subepidermal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4265394,FALSE,Edema of vulva,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4267552,FALSE,Primary lymphedema tardum,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4270861,FALSE,Allergic angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4270865,FALSE,Episodic angioedema with eosinophilia,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4276529,FALSE,Edema of spinal cord,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4290333,FALSE,Macular retinal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4291296,FALSE,Lymphedema of uncertain etiology,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4291466,FALSE,Periodic edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4292365,FALSE,Angioedema of tongue,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4292366,FALSE,Cholinergic angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4293698,FALSE,Lymphedema of ear,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4296243,FALSE,Cerebral edema control,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4296363,FALSE,Lymphedema of eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4296364,FALSE,Lymphedema of lip,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4296365,FALSE,Lymphedema of penis,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4296366,FALSE,Lymphedema of vulva,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4296646,FALSE,Factitious lymphedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4297361,FALSE,Angioedema and/or urticaria,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4299016,FALSE,Acute edema blisters,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4299806,FALSE,Lymphedema of lower extremity,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4299807,FALSE,Lymphedema of genitalia,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4301048,FALSE,Penile venereal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4301157,FALSE,Angioedema caused by angiotensin-converting-enzyme inhibitor,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4304346,FALSE,Inflammatory edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4308632,FALSE,Optic disc edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4309070,FALSE,Edema of extremity,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4311956,FALSE,Chronic edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4317260,FALSE,Edematous skin,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
@@ -189,47 +123,24 @@ peripheral_edema,Peripheral oedema,condition,4319307,FALSE,Mucous membrane edema
 peripheral_edema,Peripheral oedema,condition,4321716,FALSE,Gingival edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4321748,FALSE,Leukedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4323491,FALSE,Lymphedema of scrotum,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4334119,FALSE,Aphakic corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4334176,FALSE,Noncystoid edema of macula of retina,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4334751,FALSE,Phakic corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4334752,FALSE,Pseudophakic corneal edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,4339010,FALSE,Central retinal vein occlusion with macular edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,4339391,FALSE,Intercellular edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Observation,standard,Edema
-peripheral_edema,Peripheral oedema,condition,36684660,FALSE,Cystoid macular edema of right retina,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,36684726,FALSE,Cystoid macular edema of left retina,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,36684786,FALSE,Bilateral cystoid macular edema of retinas,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36712935,FALSE,Lymphedema of right lower limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36712936,FALSE,Lymphedema of left lower limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36712937,FALSE,Lymphedema of bilateral lower limbs,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36712938,FALSE,Lymphedema of right upper limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,36712941,FALSE,Macular edema of retina of bilateral eyes,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36712976,FALSE,Venous stasis edema of bilateral lower limbs,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36712977,FALSE,Venous stasis edema of left lower limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36715489,FALSE,Localized edema due to fluid overload,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36715511,FALSE,Edema due to fluid overload,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,36717015,FALSE,Edema of optic disc of bilateral eyes,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36717150,FALSE,Fluid overload without edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36717276,FALSE,Lymphedema of left upper limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,36717281,FALSE,Venous stasis edema of right lower limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,36717304,FALSE,Non-traumatic cerebral edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37108888,FALSE,Macular edema of retina of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37108889,FALSE,Macular edema of retina of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37108959,FALSE,Edema of optic disc of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37110554,FALSE,Physical angioedema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37110576,FALSE,Edema of soft tissue due to increased capillary pressure,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37117079,FALSE,Edema of optic disc of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37207425,FALSE,Mild generalized edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37207426,FALSE,Moderate generalized edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37207427,FALSE,Severe generalized edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37207850,FALSE,Pseudopapilledema of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37207887,FALSE,Conjunctival edema of right eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37207910,FALSE,Pseudopapilledema of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37207947,FALSE,Conjunctival edema of left eye,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37207959,FALSE,Edema of right upper eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37207960,FALSE,Edema of left upper eyelid,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37207971,FALSE,Bilateral pseudopapilledema of eyes,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37207994,FALSE,Bilateral conjunctival edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37208020,FALSE,Bilateral periorbital edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37209358,FALSE,Edema of bilateral eyelids,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37311245,FALSE,Bilateral upper limb edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37311246,FALSE,Edema of right upper limb,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
@@ -243,11 +154,9 @@ peripheral_edema,Peripheral oedema,condition,37311855,FALSE,Bilateral upper arm 
 peripheral_edema,Peripheral oedema,condition,37311856,FALSE,Edema of right upper arm,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37311857,FALSE,Edema of left upper arm,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,37311858,FALSE,Bilateral lower leg edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,37311894,FALSE,Pitting edema of lip,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,40480099,FALSE,Edema of upper arm,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,40480101,FALSE,Edema of calf,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,40480159,FALSE,Edema of chest wall,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
-peripheral_edema,Peripheral oedema,condition,40480516,FALSE,Orbital edema,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,40481037,FALSE,Edema of palm of hand,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,40481124,FALSE,Edema of back,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema
 peripheral_edema,Peripheral oedema,condition,40481573,FALSE,Edema of all toes,SNOMED,Edema,reviewed_seed,Imported from master codelists,Condition,standard,Edema

@@ -15,8 +15,8 @@ ace_inhibitors_cough,ace_inhibitors,cough,diagnosis,1,positive,above_1,TRUE,Tier
 ace_inhibitors_antitussives,ace_inhibitors,antitussives,proxy,1,positive,above_1,TRUE,Tier 1 proxy core
 antipsychotics_extrapyramidal,antipsychotics,extrapyramidal_or_drug_induced_parkinsonism,diagnosis,1,positive,above_1,TRUE,Tier 1 clinical outcome
 antipsychotics_antiparkinson,antipsychotics,antiparkinson_medicines,proxy,1,positive,above_1,TRUE,Tier 1 proxy core
-ppi_migraine,proton_pump_inhibitors,migraine,diagnosis,1,negative,not_above_1,TRUE,Tier 1 negative clinical outcome
-ppi_antimigraine,proton_pump_inhibitors,antimigraine_medicines,proxy,1,negative,not_above_1,TRUE,Tier 1 negative proxy core
+ppi_migraine,proton_pump_inhibitors,migraine,diagnosis,1,uncertain,unknown,FALSE,Originally candidate negative; headache/migraine association uncertain; descriptive only; revised independently of observed result
+ppi_antimigraine,proton_pump_inhibitors,antimigraine_medicines,proxy,1,uncertain,unknown,FALSE,Originally candidate negative; headache/migraine association uncertain; descriptive only; revised independently of observed result
 nsaids_glaucoma,nsaids,glaucoma,diagnosis,1,negative,not_above_1,TRUE,Tier 1 negative clinical outcome
 nsaids_ophthalmologicals,nsaids,ophthalmological_medicines,proxy,1,negative,not_above_1,TRUE,Tier 1 negative proxy core; low specificity
 bisphosphonates_depression,bisphosphonates,depression,diagnosis,1,negative,not_above_1,TRUE,Tier 1 negative clinical outcome
@@ -25,8 +25,8 @@ ace_inhibitors_seizure,ace_inhibitors,seizure,diagnosis,1,negative,not_above_1,T
 ace_inhibitors_antiepileptics,ace_inhibitors,antiepileptics,proxy,1,negative,not_above_1,TRUE,Tier 1 negative proxy core; marker nonspecific
 dhp_ccb_osteoporosis,dhp_calcium_channel_blockers,osteoporosis,diagnosis,1,negative,not_above_1,TRUE,Tier 1 negative clinical outcome
 dhp_ccb_osteoporosis_medicines,dhp_calcium_channel_blockers,osteoporosis_medicines,proxy,1,negative,not_above_1,TRUE,Tier 1 negative proxy core
-bisphosphonates_migraine,bisphosphonates,migraine,diagnosis,1,negative,not_above_1,TRUE,Tier 1 negative clinical outcome
-bisphosphonates_antimigraine,bisphosphonates,antimigraine_medicines,proxy,1,negative,not_above_1,TRUE,Tier 1 negative proxy core
+bisphosphonates_migraine,bisphosphonates,migraine,diagnosis,1,uncertain,unknown,FALSE,Originally candidate negative; headache/migraine association uncertain; descriptive only; revised independently of observed result
+bisphosphonates_antimigraine,bisphosphonates,antimigraine_medicines,proxy,1,uncertain,unknown,FALSE,Originally candidate negative; headache/migraine association uncertain; descriptive only; revised independently of observed result
 opioids_gout_or_hyperuricemia,opioids,gout_or_hyperuricemia,diagnosis,1,negative,not_above_1,TRUE,Tier 1 negative clinical outcome
 opioids_antigout,opioids,antigout_medicines,proxy,1,negative,not_above_1,TRUE,Tier 1 negative proxy core
 statins_myopathy,statins,myopathy,diagnosis,2,positive,above_1,TRUE,Tier 2 diagnosis extension
